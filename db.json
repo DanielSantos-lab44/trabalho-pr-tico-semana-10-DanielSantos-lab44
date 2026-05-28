@@ -1,0 +1,25 @@
+{
+  "dados": [
+    {
+      "id": "1",
+      "titulo": "Crianças",
+      "descricao": "Trilhas lúdicas, oficinas na terra e muito contato com a fauna local.",
+      "conteudo": "Uma montanha de escalada para crianças de 8 a 12 anos de idade...",
+      "img": "http://localhost:3000/img/criancas.jpg"
+    },
+    {
+      "id": "2",
+      "titulo": "Família",
+      "descricao": "Áreas de piquenique, caminhadas guiadas leves e momentos para desconectar.",
+      "conteudo": "Espaços amplos e seguros com mesas de piquenique...",
+      "img": "http://localhost:3000/img/familia.jpg"
+    },
+    {
+      "id": "3",
+      "titulo": "Adultos",
+      "descricao": "Trilhas noturnas, percursos de alta intensidade e shows inesquecíveis.",
+      "conteudo": "Para os mais aventureiros, oferecemos trilhas de nível avançado...",
+      "img": "http://localhost:3000/img/adultos.jpg"
+    }
+  ]
+}
